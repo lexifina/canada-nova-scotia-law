@@ -8,9 +8,9 @@ The law of Nova Scotia (CA-NS) as a git history: one file per provision, one com
 
 | Folder | Text | Versions | History |
 | --- | --- | ---: | --- |
-| `interpretation-act/` | Interpretation Act (R.S.N.S. 1989, c. 235) | 1 | Current consolidation dated 29 January 2026 |
-| `human-rights-act/` | Human Rights Act (R.S.N.S. 1989, c. 214) | 1 | Current consolidation dated 26 January 2026 |
-| `limitation-of-actions-act/` | Limitation of Actions Act (S.N.S. 2014, c. 35) | 1 | Current consolidation dated 3 February 2026 |
+| `act/interpretation-act/` | Interpretation Act (R.S.N.S. 1989, c. 235) | 1 | Current consolidation dated 29 January 2026 |
+| `act/human-rights-act/` | Human Rights Act (R.S.N.S. 1989, c. 214) | 1 | Current consolidation dated 26 January 2026 |
+| `act/limitation-of-actions-act/` | Limitation of Actions Act (S.N.S. 2014, c. 35) | 1 | Current consolidation dated 3 February 2026 |
 
 **Why only these.** These three statutes were read from the Internet Archive's captures of 18 April 2026 and dated from the "created" date in each page's source. The amendment citations printed after each section are not kept in the text, so the history starts at these versions.
 
